@@ -1,0 +1,170 @@
+:root {
+  --text: #1b1b1b;
+  --muted: #555;
+  --line: #dcdcdc;
+  --accent: #2f6f4f;
+  --bg: #fbfbf9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.site-header {
+  width: 90%;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1.5rem 0 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+  letter-spacing: -0.01em;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: var(--accent);
+  text-decoration: none;
+  padding: 0.35em 0.1em;
+  font-size: 0.95rem;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: 90%;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.card {
+  position: relative;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.5rem;
+  bottom: 1.5rem;
+  width: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0 0 0.75rem;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.grid {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.box {
+  flex: 1 1 0;
+  background: #f4f6f4;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.75em 0.9em;
+  font-size: 0.95rem;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.box h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+.box p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.box:hover {
+  background: #eaf0ea;
+  transform: translateY(-2px);
+}
+
+.hidden-visibility {
+  visibility: hidden;
+}
+
+.hidden-display {
+  display: none;
+}
+
+.note {
+  color: var(--muted);
+}
+
+#special {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.site-footer {
+  width: 90%;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1rem 0 3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    flex-direction: column;
+  }
+
+  .site-header,
+  main,
+  .site-footer {
+    width: 92%;
+  }
+
+  .card {
+    padding: 1.25rem;
+  }
+
+  .site-header h1 {
+    font-size: 1.4rem;
+  }
+}

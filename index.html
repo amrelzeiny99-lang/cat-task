@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAT Reloaded Task - HTML &amp; CSS Answers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>HTML &amp; CSS Task</h1>
+    <nav class="site-nav">
+      <a href="#answers">Answers</a>
+      <a href="#demo">Demo</a>
+      <a href="#resources" target="_blank" rel="noopener">MDN</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <article id="answers" class="card">
+      <h2>Answers</h2>
+      <p>All eight answers are written out in README.md, and every concept they describe is used somewhere in this page.</p>
+    </article>
+
+    <section id="demo" class="card">
+      <h2>Demo</h2>
+      <p>Hover a box to see the pseudo-class, and look at the left edge of each box to see the pseudo-element.</p>
+
+      <div class="grid">
+        <div class="box">
+          <h3>Semantic layout</h3>
+          <p>This page is built from header, nav, main, article, section and footer.</p>
+        </div>
+        <div class="box">
+          <h3>Units</h3>
+          <p>The border is in px, the spacing is in rem, and the padding inside this box scales with its own font size in em.</p>
+        </div>
+        <div class="box">
+          <h3>Responsive</h3>
+          <p>Below 768px this row turns into a column. Try resizing the window.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>display vs visibility</h2>
+      <p>Both boxes below are hidden. The first one leaves a gap because it still takes space, the second one does not.</p>
+      <div class="hidden-visibility box">visibility hidden</div>
+      <div class="hidden-display box">display none</div>
+      <p>The end of this paragraph is right after the hidden boxes.</p>
+    </section>
+
+    <section class="card">
+      <h2>Specificity</h2>
+      <p class="note" id="special">This line is styled by an id rule, which beats the class rule above it.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Built for the CAT Reloaded recruitment task.</p>
+  </footer>
+
+</body>
+</html>
